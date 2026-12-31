@@ -10,7 +10,8 @@ remotely through Wyze's P2P relay (`NET_MODE=ANY`). The maintained v4 rewrite is
   password as `***` (`[AUTH] WB_API=***`, `[MTX] Auth [<user>:***]`).
 - **Images are published to GHCR only:** `ghcr.io/jotnguyen/docker-wyze-bridge`, with the same
   variants as upstream: multiarch (amd64, arm64, armv7), `-hw` and `-qsv`. A push to `main`
-  publishes `:edge`. A tag `vX.Y.Z-<suffix>.N` publishes `:X.Y.Z-<suffix>.N`.
+  publishes `:edge`. A tag `vX.Y.Z-<suffix>.N` publishes `:X.Y.Z-<suffix>.N` (the `-hw` and
+  `-qsv` images add their own suffix: `:X.Y.Z-<suffix>.N-hw`, `:X.Y.Z-<suffix>.N-qsv`).
 
 ## Wyze app-version string
 

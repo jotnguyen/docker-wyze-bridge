@@ -69,7 +69,7 @@ class WbAuth:
 
         logger.info(f"[AUTH] WB_USERNAME={cls.username}")
         logger.info(f"[AUTH] WB_PASSWORD={redact_password(cls._pass)}")
-        logger.info("[AUTH] WB_API=***")
+        logger.info(f"[AUTH] WB_API={'***' if cls.api else 'NOT SET'}")
 
     @classmethod
     def _update_credentials(cls, email: str, force: bool = False) -> None:
@@ -84,7 +84,7 @@ class WbAuth:
 
 
 def redact_password(password: Optional[str]):
-    return f"{password[0]}{'*' * (len(password) - 1)}" if password else "NOT SET"
+    return "***" if password else "NOT SET"
 
 
 STREAM_AUTH: str = env_bool("STREAM_AUTH", style="original")
